@@ -8,7 +8,6 @@ Réseau CAN 500 kbit/s (ISO 11898) à 3 nœuds STM32 : un calculateur moteur DC 
 ![CAN](https://img.shields.io/badge/Bus-CAN%20500%20kbit%2Fs-D32F2F)
 ![Langage C](https://img.shields.io/badge/Langage-C-00599C?logo=c&logoColor=white)
 ![Statut](https://img.shields.io/badge/Projet-acad%C3%A9mique%20ENIS%202026-6A1B9A)
-
 > Projet académique – Génie Systèmes Embarqués, ENIS – 2026
 
 ---
