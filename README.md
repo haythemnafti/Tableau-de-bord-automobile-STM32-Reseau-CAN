@@ -1,8 +1,8 @@
 # Tableau de bord pour une application automobile – STM32 / Réseau CAN
 
 Réseau CAN 500 kbit/s (ISO 11898) à 3 nœuds STM32 : un calculateur moteur DC en boucle fermée (régulateur PI), un calculateur capteurs et un combiné LCD faisant office de tableau de bord. Firmware en C sous FreeRTOS (STM32CubeIDE, HAL).
-
 <img src="montage.jpg" alt="Montage du projet" width="600">
+
 ![STM32](https://img.shields.io/badge/MCU-STM32-03234B?logo=stmicroelectronics&logoColor=white)
 ![FreeRTOS](https://img.shields.io/badge/RTOS-FreeRTOS-2E7D32)
 ![CAN](https://img.shields.io/badge/Bus-CAN%20500%20kbit%2Fs-D32F2F)
